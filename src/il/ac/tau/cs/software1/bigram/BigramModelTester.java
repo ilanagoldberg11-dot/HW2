@@ -90,7 +90,7 @@ public class BigramModelTester {
                 if (sG.getWordIndex(word) != BigramModel.ELEMENT_NOT_FOUND) {
                     System.out.println("    closest word to '" + word + "': " + sG.getClosestWord(word));
                 }
-            }
+           }
         }
 
         System.out.println("done!");
